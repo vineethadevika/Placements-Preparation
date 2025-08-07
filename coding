@@ -1,0 +1,8 @@
+Date : 07-08-2025
+In Java:
+After reading numeric input with nextInt() or nextDouble(), use an extra sc.nextLine() to handle the newline before reading a string with nextLine().
+Strings 
+=====================================================================================================================================================
+BigInteger b = new BigInteger(n);            // Convert string n to BigInteger
+BigInteger result = b.add(BigInteger.ONE);   // Add 1 to the BigInteger
+System.out.println(result.toString());       // Print result as string
