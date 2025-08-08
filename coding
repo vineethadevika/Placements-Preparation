@@ -6,3 +6,6 @@ Strings
 BigInteger b = new BigInteger(n);            // Convert string n to BigInteger
 BigInteger result = b.add(BigInteger.ONE);   // Add 1 to the BigInteger
 System.out.println(result.toString());       // Print result as string
+
+Date : 08-08-2025
+if (s.matches(".*[aeiou]{3,}.*"))   // Check if s has 3 or more vowels in a row
