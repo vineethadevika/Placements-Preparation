@@ -33,4 +33,24 @@ class Solution {
     }
 }
 
+1️⃣ Integer → String
+String.valueOf(n)
+    or
+Integer.toString(n)
 
+Example:
+
+int n = 123;
+String s1 = String.valueOf(n);   // "123"
+String s2 = Integer.toString(n); // "123"
+
+2️⃣ String → Integer
+Integer.parseInt(str) → gives primitive int
+    or
+Integer.valueOf(str) → gives Integer object (can auto-unbox to int)
+
+Example:
+
+String str = "123";
+int num1 = Integer.parseInt(str);    // 123
+Integer num2 = Integer.valueOf(str); // 123 (Integer object).
