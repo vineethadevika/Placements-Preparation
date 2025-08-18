@@ -54,3 +54,18 @@ Example:
 String str = "123";
 int num1 = Integer.parseInt(str);    // 123
 Integer num2 = Integer.valueOf(str); // 123 (Integer object).
+
+Date: 18-08-2025
+
+String & Integer Formatting
+First column (String) → left-justified, width 15
+Format: %-15s
+Second column (Integer) → exactly 3 digits, padded with leading zeroes
+Format: %03d
+
+Example Format String
+System.out.printf("%-15s%03d%n", s, x);  OR    System.out.printf("%-15s%03d%n", s, x);
+
+Example
+Input → cpp 65
+Output → cpp 065
